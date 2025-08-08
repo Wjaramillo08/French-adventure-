@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>French Adventure — v2</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>🇫🇷 French Adventure</h1>
+    <p class="tag">Turn daily practice into a journey across France</p>
+  </header>
+
+  <main class="container">
+    <section id="dashboard" class="card">
+      <div class="status">
+        <div>🔥 Streak: <strong id="streak">0</strong> days</div>
+        <div>⭐ XP: <strong id="xp">0</strong></div>
+      </div>
+      <progress id="xpbar" value="0" max="100"></progress>
+      <div class="actions">
+        <button id="startBtn">Start Today's Lesson</button>
+        <button id="flashBtn">📇 Flashcards</button>
+        <button id="quizBtn">📝 Quiz</button>
+        <button id="progBtn">📊 Progress</button>
+      </div>
+      <p class="hint">Complete lessons to earn XP, keep your streak, and unlock cities on the map.</p>
+    </section>
+
+    <section class="card mapcard">
+      <h2>Travel Map</h2>
+      <p class="muted">Unlock cities as you earn XP</p>
+      <div id="map">
+        <!-- simple stylized cities -->
+        <div class="city" data-city="Paris" style="left:55%;top:20%;">Paris</div>
+        <div class="city" data-city="Lyon" style="left:60%;top:45%;">Lyon</div>
+        <div class="city" data-city="Marseille" style="left:70%;top:75%;">Marseille</div>
+        <div class="city" data-city="Bordeaux" style="left:20%;top:60%;">Bordeaux</div>
+      </div>
+    </section>
+
+    <section class="card about">
+      <h2>How it works</h2>
+      <ul>
+        <li>Daily lesson = short set of flashcards + a quiz.</li>
+        <li>Earn XP and keep your streak. Unlock cities with XP.</li>
+        <li>Spaced repetition: cards scheduled by performance for smart review.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Modal container -->
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-panel">
+      <div id="modal-content"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+      <button class="modal-close" id="modal-close">✕</button>
+    </div>
+  </div>
+
+  <footer class="bottom">
+    <small>Made with ❤️ — Open <code>index.html</code> in your browser. PWA-ready.</small>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
